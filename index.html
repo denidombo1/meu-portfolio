@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Denilson | Developer</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #080b14;
+  color: white;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+  background: #0c1120;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: bold;
+  color: #38bdf8;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 18px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #38bdf8;
+}
+
+.hero {
+  min-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 60px 10%;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 8vw, 65px);
+  margin: 15px 0;
+}
+
+.hero h1 span {
+  color: #38bdf8;
+}
+
+.hero p {
+  color: #aab4c5;
+  max-width: 550px;
+  line-height: 1.8;
+}
+
+.tag {
+  color: #38bdf8;
+  letter-spacing: 3px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 28px;
+  padding: 14px 25px;
+  background: #0284c7;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  width: fit-content;
+}
+
+section {
+  padding: 75px 10%;
+}
+
+h2 {
+  font-size: 32px;
+  margin-bottom: 25px;
+  color: #38bdf8;
+}
+
+section p {
+  color: #aab4c5;
+  line-height: 1.8;
+}
+
+.skills, .projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 18px;
+}
+
+.card {
+  background: #111827;
+  border: 1px solid #243247;
+  padding: 25px;
+  border-radius: 12px;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: #38bdf8;
+}
+
+.card h3 {
+  color: white;
+  margin-bottom: 12px;
+}
+
+footer {
+  padding: 30px;
+  text-align: center;
+  color: #94a3b8;
+  background: #0c1120;
+}
+
+@media(max-width: 600px) {
+  header {
+    padding: 18px 5%;
+  }
+
+  nav a {
+    margin-left: 8px;
+    font-size: 12px;
+  }
+
+  section {
+    padding: 55px 7%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Denilson.dev</div>
+  <nav>
+    <a href="#inicio">Início</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#skills">Skills</a>
+    <a href="#projetos">Projectos</a>
+  </nav>
+</header>
+
+<section class="hero" id="inicio">
+  <span class="tag">OLÁ, MUNDO! 👋</span>
+
+  <h1>Sou <span>Denilson</span><br>
+  Developer em formação.</h1>
+
+  <p>
+    Apaixonado por tecnologia, programação
+    e criação de soluções digitais.
+    Estou a construir o meu futuro através do código.
+  </p>
+
+  <a href="#projetos" class="btn">
+    Ver os meus projectos →
+  </a>
+</section>
+
+<section id="sobre">
+  <h2>Sobre mim</h2>
+  <p>
+    Sou um entusiasta da programação e tecnologia.
+    Gosto de transformar ideias em projectos digitais.
+    Estou a desenvolver as minhas competências
+    em desenvolvimento web e aplicações.
+  </p>
+</section>
+
+<section id="skills">
+  <h2>Minhas competências</h2>
+
+  <div class="skills">
+    <div class="card"><h3>HTML5</h3><p>Estrutura web</p></div>
+    <div class="card"><h3>CSS3</h3><p>Design moderno</p></div>
+    <div class="card"><h3>JavaScript</h3><p>Interactividade</p></div>
+    <div class="card"><h3>Python</h3><p>Programação</p></div>
+    <div class="card"><h3>Flutter</h3><p>Apps mobile</p></div>
+  </div>
+</section>
+
+<section id="projetos">
+  <h2>Meus projectos</h2>
+
+  <div class="projects">
+    <div class="card">
+      <h3>Projecto 01</h3>
+      <p>O meu primeiro projecto web.</p>
+    </div>
+
+    <div class="card">
+      <h3>Projecto 02</h3>
+      <p>Uma aplicação em desenvolvimento.</p>
+    </div>
+
+    <div class="card">
+      <h3>Projecto 03</h3>
+      <p>Uma ideia que vou transformar em realidade.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contacto">
+  <h2>Contactos</h2>
+  <p>Vamos criar algo incrível juntos!</p>
+  <a class="btn" href="mailto:teuemail@gmail.com">
+    Enviar mensagem
+  </a>
+</section>
+
+<footer>
+  © 2026 Denilson.dev | Criado com dedicação ❤️
+</footer>
+
+</body>
+</html>
