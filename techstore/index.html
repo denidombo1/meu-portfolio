@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090d18">
+  <title>TechStore | Tecnologia</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+  <a href="#" class="logo">Tech<span>Store</span></a>
+
+  <nav>
+    <a href="#inicio">Início</a>
+    <a href="#produtos">Produtos</a>
+    <a href="#carrinho">Carrinho</a>
+  </nav>
+
+  <a href="#carrinho" class="cart-link">
+    🛒 <span id="cart-count">0</span>
+  </a>
+</header>
+
+<main>
+
+  <section class="hero" id="inicio">
+    <div class="hero-content">
+      <span class="tag">TECNOLOGIA AO TEU ALCANCE</span>
+      <h1>Descobre o futuro da <span>tecnologia.</span></h1>
+      <p>
+        Explora produtos tecnológicos e encontra
+        os equipamentos ideais para ti.
+      </p>
+      <a href="#produtos" class="primary-btn">
+        Explorar produtos →
+      </a>
+    </div>
+  </section>
+
+  <section class="products-section" id="produtos">
+
+    <div class="section-heading">
+      <div>
+        <span class="tag">A NOSSA COLEÇÃO</span>
+        <h2>Produtos em destaque</h2>
+        <p>Escolhe os teus equipamentos favoritos.</p>
+      </div>
+    </div>
+
+    <div class="search-area">
+      <input
+        type="search"
+        id="search"
+        placeholder="Pesquisar produtos..."
+      >
+
+      <select id="category-filter">
+        <option value="all">Todas as categorias</option>
+        <option value="Computadores">Computadores</option>
+        <option value="Telemóveis">Telemóveis</option>
+        <option value="Acessórios">Acessórios</option>
+      </select>
+    </div>
+
+    <div class="product-grid" id="product-grid"></div>
+
+  </section>
+
+  <section class="cart-section" id="carrinho">
+
+    <div class="section-heading">
+      <div>
+        <span class="tag">A TUA SELEÇÃO</span>
+        <h2>O meu carrinho</h2>
+        <p>Revê os produtos que escolheste.</p>
+      </div>
+    </div>
+
+    <div id="cart-items" class="cart-items"></div>
+
+    <div class="cart-summary">
+      <div class="summary-line">
+        <span>Quantidade de produtos</span>
+        <strong id="summary-count">0</strong>
+      </div>
+
+      <div class="summary-line total-line">
+        <span>Total da compra</span>
+        <strong id="cart-total">0 Kz</strong>
+      </div>
+
+      <button id="clear-cart" class="secondary-btn">
+        Limpar carrinho
+      </button>
+
+      <button id="checkout-btn" class="primary-btn">
+        Finalizar demonstração
+      </button>
+
+      <p class="notice">
+        Loja demonstrativa. Não são realizados pagamentos reais.
+      </p>
+    </div>
+
+  </section>
+
+</main>
+
+<footer>
+  <h3>TechStore</h3>
+  <p>© 2026 TechStore. Desenvolvido por Denilson.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
