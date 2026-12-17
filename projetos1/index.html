@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090d18">
+  <title>TaskFlow | Gestor de Tarefas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+  <aside class="sidebar">
+    <h2 class="logo">Task<span>Flow</span></h2>
+
+    <nav>
+      <a href="#dashboard" class="active">▦ Dashboard</a>
+      <a href="#tarefas">☑ Minhas tarefas</a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <p>TaskFlow v1.0</p>
+      <small>Organiza. Executa. Evolui.</small>
+    </div>
+  </aside>
+
+  <main class="main-content">
+
+    <header class="topbar">
+      <div>
+        <p class="welcome">Bem-vindo ao teu espaço</p>
+        <h1>Gestor de Tarefas</h1>
+      </div>
+      <div class="avatar">TF</div>
+    </header>
+
+    <section class="hero-card" id="dashboard">
+      <div>
+        <p>O teu progresso</p>
+        <h2 id="progress">0%</h2>
+        <span id="progress-text">Começa por adicionar uma tarefa.</span>
+      </div>
+      <div class="hero-icon">✓</div>
+    </section>
+
+    <section class="stats">
+
+      <article class="stat-card">
+        <p>Total de tarefas</p>
+        <h3 id="total-tasks">0</h3>
+      </article>
+
+      <article class="stat-card">
+        <p>Concluídas</p>
+        <h3 id="completed-tasks">0</h3>
+      </article>
+
+      <article class="stat-card">
+        <p>Pendentes</p>
+        <h3 id="pending-tasks">0</h3>
+      </article>
+
+    </section>
+
+    <section class="panel" id="tarefas">
+
+      <div class="section-heading">
+        <div>
+          <h2>Nova tarefa</h2>
+          <p>Organiza as tuas atividades.</p>
+        </div>
+      </div>
+
+      <form id="task-form">
+
+        <div class="form-group">
+          <label for="task-title">Nome da tarefa</label>
+          <input
+            type="text"
+            id="task-title"
+            placeholder="Ex: Estudar JavaScript"
+            maxlength="100"
+            required
+          >
+        </div>
+
+        <div class="form-row">
+
+          <div class="form-group">
+            <label for="task-priority">Prioridade</label>
+            <select id="task-priority">
+              <option value="low">Baixa</option>
+              <option value="medium" selected>Média</option>
+              <option value="high">Alta</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="task-date">Data limite</label>
+            <input type="date" id="task-date">
+          </div>
+
+        </div>
+
+        <button type="submit" class="primary-btn">
+          + Adicionar tarefa
+        </button>
+
+      </form>
+
+    </section>
+
+    <section class="panel">
+
+      <div class="section-heading">
+        <div>
+          <h2>Minhas tarefas</h2>
+          <p>Controla o teu progresso.</p>
+        </div>
+      </div>
+
+      <input
+        type="search"
+        id="search-task"
+        placeholder="Pesquisar tarefas..."
+      >
+
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">Todas</button>
+        <button class="filter-btn" data-filter="pending">Pendentes</button>
+        <button class="filter-btn" data-filter="completed">Concluídas</button>
+      </div>
+
+      <div id="task-list" class="task-list"></div>
+
+    </section>
+
+    <footer>
+      © 2026 TaskFlow | Desenvolvido por Denilson.
+    </footer>
+
+  </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
