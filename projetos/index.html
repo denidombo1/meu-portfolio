@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090d18">
+  <title>FinTrack | Gestão Financeira</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="app">
+
+    <aside class="sidebar">
+      <h2 class="logo">Fin<span>Track</span></h2>
+
+      <nav>
+        <a href="#dashboard" class="active">▦ Dashboard</a>
+        <a href="#movimentos">↔ Movimentos</a>
+        <a href="#estatisticas">▥ Estatísticas</a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <p>FinTrack v1.0</p>
+        <small>O teu dinheiro sob controlo.</small>
+      </div>
+    </aside>
+
+    <main class="main-content">
+
+      <header class="topbar">
+        <div>
+          <p class="welcome">Bem-vindo ao teu espaço</p>
+          <h1>Dashboard</h1>
+        </div>
+        <div class="avatar">FT</div>
+      </header>
+
+      <section class="balance-card" id="dashboard">
+        <div>
+          <p>Saldo disponível</p>
+          <h2 id="balance">0,00 Kz</h2>
+          <span>O teu resumo financeiro</span>
+        </div>
+        <div class="balance-icon">₭</div>
+      </section>
+
+      <section class="stats">
+
+        <article class="stat-card">
+          <p>Receitas</p>
+          <h3 id="income">0,00 Kz</h3>
+          <span class="positive">↑ Entradas</span>
+        </article>
+
+        <article class="stat-card">
+          <p>Despesas</p>
+          <h3 id="expense">0,00 Kz</h3>
+          <span class="negative">↓ Saídas</span>
+        </article>
+
+      </section>
+
+      <section class="panel" id="movimentos">
+        <div class="section-heading">
+          <div>
+            <h2>Novo movimento</h2>
+            <p>Regista uma receita ou despesa.</p>
+          </div>
+        </div>
+
+        <form id="transaction-form">
+
+          <div class="form-group">
+            <label for="description">Descrição</label>
+            <input
+              type="text"
+              id="description"
+              placeholder="Ex: Compra de alimentos"
+              required
+            >
+          </div>
+
+          <div class="form-row">
+
+            <div class="form-group">
+              <label for="amount">Valor (Kz)</label>
+              <input
+                type="number"
+                id="amount"
+                placeholder="Ex: 5000"
+                min="1"
+                step="0.01"
+                required
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="type">Tipo</label>
+              <select id="type">
+                <option value="income">Receita</option>
+                <option value="expense">Despesa</option>
+              </select>
+            </div>
+
+          </div>
+
+          <div class="form-group">
+            <label for="category">Categoria</label>
+            <select id="category">
+              <option value="Alimentação">Alimentação</option>
+              <option value="Transporte">Transporte</option>
+              <option value="Estudos">Estudos</option>
+              <option value="Salário">Salário</option>
+              <option value="Tecnologia">Tecnologia</option>
+              <option value="Outros">Outros</option>
+            </select>
+          </div>
+
+          <button type="submit" class="primary-btn">
+            + Adicionar movimento
+          </button>
+
+        </form>
+      </section>
+
+      <section class="panel" id="estatisticas">
+        <div class="section-heading">
+          <div>
+            <h2>Histórico financeiro</h2>
+            <p>Os teus movimentos recentes.</p>
+          </div>
+        </div>
+
+        <div id="transaction-list" class="transaction-list">
+          <p class="empty-state">
+            Ainda não tens movimentos registados.
+          </p>
+        </div>
+      </section>
+
+      <footer>
+        <p>© 2026 FinTrack. Desenvolvido por Denilson.</p>
+      </footer>
+
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
